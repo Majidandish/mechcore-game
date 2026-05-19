@@ -1,0 +1,31 @@
+[gd_scene load_steps=3 format=3 uid="uid://robot_base"]
+
+[ext_resource type="Script" path="res://scripts/core/robot_controller.gd" id="1"]
+[ext_resource type="Script" path="res://scripts/physics/robot_physics.gd" id="2"]
+
+[node name="RobotBase" type="CharacterBody3D"]
+script = ExtResource("1")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = CapsuleShape3D.new()
+
+[node name="RobotPhysics" type="Node" parent="."]
+script = ExtResource("2")
+
+[node name="SocketCore" type="Node3D" parent="."]
+position = Vector3(0, 0.5, 0)
+
+[node name="SocketLegs" type="Node3D" parent="."]
+position = Vector3(0, -0.8, 0)
+
+[node name="SocketArmLeft" type="Node3D" parent="."]
+position = Vector3(-0.6, 0.3, 0)
+
+[node name="SocketArmRight" type="Node3D" parent="."]
+position = Vector3(0.6, 0.3, 0)
+
+[node name="SocketWeapon" type="Node3D" parent="."]
+position = Vector3(0.6, 0.4, -0.3)
+
+[node name="SocketHead" type="Node3D" parent="."]
+position = Vector3(0, 1.1, 0)

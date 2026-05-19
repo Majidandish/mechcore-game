@@ -1,0 +1,145 @@
+{
+  "cores": {
+    "core_light_v1": {
+      "id": "core_light_v1",
+      "name": "Light Core",
+      "scene": "res://scenes/parts/core_light.tscn",
+      "weight": 20.0,
+      "max_energy": 100.0,
+      "energy_regen": 5.0,
+      "max_heat": 80.0,
+      "heat_dissipation": 3.0,
+      "armor": 30.0,
+      "socket_slots": ["head", "arm_left", "arm_right", "legs", "weapon"]
+    },
+    "core_heavy_v1": {
+      "id": "core_heavy_v1",
+      "name": "Heavy Core",
+      "scene": "res://scenes/parts/core_heavy.tscn",
+      "weight": 60.0,
+      "max_energy": 200.0,
+      "energy_regen": 8.0,
+      "max_heat": 150.0,
+      "heat_dissipation": 6.0,
+      "armor": 80.0,
+      "socket_slots": ["head", "arm_left", "arm_right", "legs", "weapon", "utility"]
+    }
+  },
+  "legs": {
+    "legs_biped_v1": {
+      "id": "legs_biped_v1",
+      "name": "Biped Legs",
+      "scene": "res://scenes/parts/legs_biped.tscn",
+      "weight": 15.0,
+      "energy_cost": 2.0,
+      "heat_gen": 1.0,
+      "speed": 8.0,
+      "stability": 0.8,
+      "can_jump": true,
+      "jump_force": 10.0
+    },
+    "legs_spider_v1": {
+      "id": "legs_spider_v1",
+      "name": "Spider Legs",
+      "scene": "res://scenes/parts/legs_spider.tscn",
+      "weight": 25.0,
+      "energy_cost": 4.0,
+      "heat_gen": 2.0,
+      "speed": 12.0,
+      "stability": 1.0,
+      "can_jump": false,
+      "jump_force": 0.0
+    },
+    "legs_tank_v1": {
+      "id": "legs_tank_v1",
+      "name": "Tank Treads",
+      "scene": "res://scenes/parts/legs_tank.tscn",
+      "weight": 40.0,
+      "energy_cost": 6.0,
+      "heat_gen": 3.0,
+      "speed": 4.0,
+      "stability": 1.5,
+      "can_jump": false,
+      "jump_force": 0.0
+    }
+  },
+  "arms": {
+    "arm_light_v1": {
+      "id": "arm_light_v1",
+      "name": "Light Arm",
+      "scene": "res://scenes/parts/arm_light.tscn",
+      "weight": 8.0,
+      "energy_cost": 1.0,
+      "heat_gen": 0.5,
+      "armor": 15.0,
+      "weapon_slots": 1
+    },
+    "arm_heavy_v1": {
+      "id": "arm_heavy_v1",
+      "name": "Heavy Arm",
+      "scene": "res://scenes/parts/arm_heavy.tscn",
+      "weight": 20.0,
+      "energy_cost": 2.5,
+      "heat_gen": 1.5,
+      "armor": 40.0,
+      "weapon_slots": 2
+    }
+  },
+  "weapons": {
+    "laser_mk1": {
+      "id": "laser_mk1",
+      "name": "Laser MK1",
+      "scene": "res://scenes/weapons/laser_mk1.tscn",
+      "weight": 5.0,
+      "energy_cost": 10.0,
+      "heat_gen": 8.0,
+      "damage": 25.0,
+      "fire_rate": 0.2,
+      "range": 40.0,
+      "knockback": 2.0,
+      "projectile_speed": 60.0,
+      "type": "beam"
+    },
+    "cannon_mk1": {
+      "id": "cannon_mk1",
+      "name": "Cannon MK1",
+      "scene": "res://scenes/weapons/cannon_mk1.tscn",
+      "weight": 15.0,
+      "energy_cost": 20.0,
+      "heat_gen": 15.0,
+      "damage": 80.0,
+      "fire_rate": 1.5,
+      "range": 30.0,
+      "knockback": 15.0,
+      "projectile_speed": 40.0,
+      "type": "projectile"
+    },
+    "minigun_mk1": {
+      "id": "minigun_mk1",
+      "name": "Minigun MK1",
+      "scene": "res://scenes/weapons/minigun_mk1.tscn",
+      "weight": 12.0,
+      "energy_cost": 5.0,
+      "heat_gen": 12.0,
+      "damage": 8.0,
+      "fire_rate": 0.08,
+      "range": 20.0,
+      "knockback": 1.0,
+      "projectile_speed": 50.0,
+      "type": "projectile"
+    }
+  },
+  "heads": {
+    "head_sensor_v1": {
+      "id": "head_sensor_v1",
+      "name": "Sensor Head",
+      "scene": "res://scenes/parts/head_sensor.tscn",
+      "weight": 5.0,
+      "energy_cost": 1.0,
+      "heat_gen": 0.3,
+      "armor": 10.0,
+      "detection_range": 30.0,
+      "scan_speed": 1.0
+    }
+  }
+}
