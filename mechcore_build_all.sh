@@ -9,7 +9,7 @@
 #   ./mechcore_build_all.sh
 # ============================================================
 
-set -e  # Exit immediately on any error
+set -e  # Exit immediately on any error۳تق
 
 echo ""
 echo "╔══════════════════════════════════════════════════╗"
